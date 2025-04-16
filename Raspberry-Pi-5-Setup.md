@@ -54,8 +54,8 @@
 
    `$ nmcli device show` and look for 
    
-   "GENERAL.DEVICE: eth0      100 (connected)" and
-   "IP4.ADDRESS[1]:           <ip address>/24
+   "GENERAL.DEVICE: eth0      100 (connected)", and
 
+   "IP4.ADDRESS[1]:           <ip address>/24
  
 
