@@ -2,7 +2,7 @@ Welcome to the pyDAQ wiki!
 
 Author: joerg.klausen@meteoswiss.ch
 
-**pYDAQ** is a data acquisition system for atmospheric monitoring and was written purely in Python. It was successfully deployed on Minix, RPI 4, and RPI 5. Currently, the following instruments are supported:
+**pYDAQ** is a data acquisition system for atmospheric monitoring and was written purely in Python. It was successfully deployed on **Minix**, **RPI 4**, and **RPI 5**. Currently, the following instruments are supported:
 
 - Thermo 49c ozone analyzer, C-Link protocol (serial)
 - Thermo 49i ozone analyzer, C-Link protocol (TCP/IP, serial)
